@@ -59,7 +59,7 @@ export default function Home() {
               {/* Technical coordinates and badge */}
               <div className="hero-top-badges">
                 <span className="hero-coords-pill">
-                  <span className="coords-dot" /> 24°53&apos;N 74°38&apos;E • Chittorgarh, RJ
+                  <span className="coords-dot" /> 24°35&apos;N 73°41&apos;E • Udaipur, Rajasthan
                 </span>
                 <span className="hero-cert-pill">
                   <ShieldCheck size={14} /> Certified Engineering Testing &amp; Surveys
@@ -202,7 +202,7 @@ export default function Home() {
               <div className="about-text-col">
                 <p className="lead-paragraph">
                   <strong>JB Tech Consultants</strong> is a trusted technical testing, surveying,
-                  and engineering consultancy based in Chittorgarh, Rajasthan.
+                  and engineering consultancy based in Udaipur, Rajasthan.
                 </p>
                 <p className="body-paragraph">
                   Operating with in-house laboratory testing facilities and company-owned mobile
@@ -448,11 +448,12 @@ export default function Home() {
             <div className="location-split-grid">
               <div className="location-info-pane">
                 <h2 className="section-title">
-                  Visit Our <em>Chittorgarh Headquarters.</em>
+                  Visit Our <em>Udaipur Office &amp; Laboratory.</em>
                 </h2>
                 <p className="location-desc">
-                  Our central office and testing facility is located on MP Setu Marg in Basant Nagar,
-                  serving as our coordination hub for field exploration teams and core drilling rigs across Rajasthan.
+                  Our office and testing facility is located at Madri Industrial Area, Udaipur —
+                  serving as our coordination hub for field exploration teams and core drilling rigs
+                  deployed across Rajasthan, including Jaipur, Jodhpur, Kota, Ajmer, and Bhilwara.
                 </p>
 
                 <div className="location-address-box">

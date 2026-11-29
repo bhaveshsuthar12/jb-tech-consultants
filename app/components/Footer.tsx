@@ -104,7 +104,7 @@ export function Footer() {
 
           <h4 className="footer-col-title" style={{ marginTop: "24px" }}>Coverage Areas</h4>
           <p className="footer-coverage-text">
-            Chittorgarh • Bhilwara • Udaipur • Kota • Rajsamand • Nimbahera •  Rajasthan and All over India
+            Udaipur • Jaipur • Jodhpur • Kota • Ajmer • Bhilwara • Chittorgarh • Rajsamand • Nimbahera • Rajasthan &amp; All India
           </p>
         </div>
 

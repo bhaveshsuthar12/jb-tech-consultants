@@ -623,14 +623,16 @@ export const businessInfo = {
   waUrl: "https://wa.me/917728053323",
   hours: "Monday – Saturday: 9:00 AM – 7:30 PM (Sunday by Appointment)",
   serviceRegions: [
-    "Chittorgarh (Headquarters)",
-    "Bhilwara",
-    "Udaipur",
+    "Udaipur (Headquarters)",
+    "Jaipur",
+    "Jodhpur",
     "Kota",
+    "Ajmer",
+    "Bhilwara",
+    "Chittorgarh",
     "Rajsamand",
     "Nimbahera",
-    "Pratapgarh",
-    "Across Rajasthan"
+    "Across Rajasthan & India"
   ]
 };
 
