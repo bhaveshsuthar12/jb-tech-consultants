@@ -171,10 +171,10 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
       url: BASE_URL,
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Plot 6, Arihant Colony, Road Number 3, Madri Industrial Area",
-        addressLocality: "Udaipur",
+        streetAddress: "1, Maharana Pratap Setu Marg, Basant Nagar, mp, Krishna Colony",
+        addressLocality: "Chittorgarh",
         addressRegion: "Rajasthan",
-        postalCode: "313003",
+        postalCode: "312001",
         addressCountry: "IN"
       }
     },

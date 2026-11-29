@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | JB Tech Consultants"
   },
   description:
-    "JB Tech Consultants – certified mining consultancy, soil testing, diamond core drilling, geotechnical investigations & geological surveys across Rajasthan (Udaipur, Jaipur, Jodhpur, Kota, Ajmer, Bhilwara). Led by Niranjan Suthar.",
+    "JB Tech Consultants – certified mining consultancy, soil testing, diamond core drilling, geotechnical investigations & geological surveys across Rajasthan (Chittorgarh, Udaipur, Jaipur, Jodhpur, Kota, Ajmer, Bhilwara). Led by Niranjan Suthar.",
   keywords: [
     /* ── National / primary ───────────────────────────── */
     "best mining consultants in India",
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
     title:
       "JB Tech Consultants | Mining Consultancy, Soil Testing & Core Drilling – Rajasthan",
     description:
-      "Certified mining consultancy, soil & mineral testing, diamond core drilling, geotechnical surveys, and geological investigations across Rajasthan. Office at Udaipur. Contact Niranjan Suthar.",
+      "Certified mining consultancy, soil & mineral testing, diamond core drilling, geotechnical surveys, and geological investigations across Rajasthan. Office at Chittorgarh. Contact Niranjan Suthar.",
     url: "https://jbtechconsultants.com",
     siteName: "JB Tech Consultants",
     locale: "en_IN",
@@ -194,10 +194,10 @@ const jsonLdSchemas = [
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Plot 6, Arihant Colony, Road Number 3, Madri Industrial Area",
-      addressLocality: "Udaipur",
+      streetAddress: "1, Maharana Pratap Setu Marg, Basant Nagar, mp, Krishna Colony",
+      addressLocality: "Chittorgarh",
       addressRegion: "Rajasthan",
-      postalCode: "313003",
+      postalCode: "312001",
       addressCountry: "IN"
     },
     areaServed: [
@@ -230,16 +230,16 @@ const jsonLdSchemas = [
     paymentAccepted: "Cash, Bank Transfer, UPI",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Plot 6, Arihant Colony, Road Number 3, Madri Industrial Area",
-      addressLocality: "Udaipur",
+      streetAddress: "1, Maharana Pratap Setu Marg, Basant Nagar, mp, Krishna Colony",
+      addressLocality: "Chittorgarh",
       addressRegion: "Rajasthan",
-      postalCode: "313003",
+      postalCode: "312001",
       addressCountry: "IN"
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 24.5854,
-      longitude: 73.7125
+      latitude: 24.8887,
+      longitude: 74.6269
     },
     hasMap: businessInfo.mapsUrl,
     sameAs: [businessInfo.waUrl, businessInfo.mapsUrl],

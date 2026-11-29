@@ -175,7 +175,7 @@ export function Footer() {
           <div className="footer-bottom-meta">
             <span>Lead Consultant: <strong>{businessInfo.leadPerson}</strong></span>
             <span>•</span>
-            <span>Udaipur, Rajasthan – 313003</span>
+            <span>Chittorgarh, Rajasthan – 312001</span>
           </div>
         </div>
       </div>

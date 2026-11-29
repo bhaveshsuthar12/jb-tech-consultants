@@ -59,7 +59,7 @@ export default function Home() {
               {/* Technical coordinates and badge */}
               <div className="hero-top-badges">
                 <span className="hero-coords-pill">
-                  <span className="coords-dot" /> 24°35&apos;N 73°41&apos;E • Udaipur, Rajasthan
+                  <span className="coords-dot" /> 24°53&apos;N 74°38&apos;E • Chittorgarh, Rajasthan
                 </span>
                 <span className="hero-cert-pill">
                   <ShieldCheck size={14} /> Certified Engineering Testing &amp; Surveys
@@ -124,11 +124,10 @@ export default function Home() {
                 <div className="hero-feature-item">
                   <MapPin size={18} className="text-gold" />
                   <div>
-                    <strong>Udaipur</strong>
+                    <strong>Chittorgarh HQ</strong>
                     <small>Mobilization Across Rajasthan</small>
                   </div>
-                </div>
-              </div>
+                </div>              </div>
             </div>
 
             {/* Hero Side Technical Card */}
@@ -202,7 +201,7 @@ export default function Home() {
               <div className="about-text-col">
                 <p className="lead-paragraph">
                   <strong>JB Tech Consultants</strong> is a trusted technical testing, surveying,
-                  and engineering consultancy based in Udaipur, Rajasthan.
+                  and engineering consultancy based in Chittorgarh, Rajasthan.
                 </p>
                 <p className="body-paragraph">
                   Operating with in-house laboratory testing facilities and company-owned mobile
@@ -448,12 +447,12 @@ export default function Home() {
             <div className="location-split-grid">
               <div className="location-info-pane">
                 <h2 className="section-title">
-                  Visit Our <em>Udaipur Office &amp; Laboratory.</em>
+                  Visit Our <em>Chittorgarh Office &amp; Laboratory.</em>
                 </h2>
                 <p className="location-desc">
-                  Our office and testing facility is located at Madri Industrial Area, Udaipur —
+                  Our office and testing facility is located at 1, Maharana Pratap Setu Marg, Basant Nagar, Krishna Colony, Chittorgarh —
                   serving as our coordination hub for field exploration teams and core drilling rigs
-                  deployed across Rajasthan, including Jaipur, Jodhpur, Kota, Ajmer, and Bhilwara.
+                  deployed across Rajasthan, including Udaipur, Jaipur, Jodhpur, Kota, Ajmer, and Bhilwara.
                 </p>
 
                 <div className="location-address-box">
