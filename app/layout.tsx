@@ -19,35 +19,57 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://jbtechconsultants.com"),
   title: {
-    default: "JB TECH CONSULTANTS | Testing, Surveying & Diamond Core Drilling | Rajasthan",
-    template: "%s | JB TECH CONSULTANTS"
+    default: "JB Tech Consultants | Soil Testing, Diamond Core Drilling & Surveys | Udaipur, Rajasthan",
+    template: "%s | JB Tech Consultants"
   },
   description:
-    "JB Tech Consultants is a certified engineering consultancy in Chittorgarh, Rajasthan. Lead by Niranjan Suthar, providing diamond core drilling, soil testing, mineral assays, geotechnical surveys, and civil testing.",
+    "JB Tech Consultants – certified geotechnical investigations, soil & mineral testing, diamond core drilling, land surveys, and structural consultancy across Rajasthan. Office at Madri Industrial Area, Udaipur. Led by Niranjan Suthar.",
   keywords: [
-    "soil testing chittorgarh",
-    "mineral testing lab rajasthan",
-    "diamond core drilling services",
+    "soil testing udaipur",
+    "soil testing rajasthan",
+    "mineral testing lab udaipur",
+    "mineral testing rajasthan",
+    "diamond core drilling udaipur",
+    "diamond core drilling rajasthan",
     "geotechnical surveys rajasthan",
-    "rock drilling agency chittorgarh",
-    "mining exploration consultants",
-    "land surveys total station dgps",
+    "geotechnical investigation udaipur",
+    "mining exploration consultants rajasthan",
+    "land surveys total station dgps rajasthan",
     "ground water surveys rajasthan",
-    "structural consultancy chittorgarh",
-    "material testing lab bhilwara udaipur",
-    "Niranjan Suthar JB Tech"
+    "structural consultancy udaipur",
+    "material testing lab bhilwara udaipur chittorgarh",
+    "rock drilling agency rajasthan",
+    "JB Tech Consultants",
+    "Niranjan Suthar engineer udaipur",
+    "engineering consultancy madri industrial area udaipur"
   ],
   authors: [{ name: "Niranjan Suthar", url: businessInfo.waUrl }],
   creator: "JB Tech Consultants",
   publisher: "JB Tech Consultants",
+  category: "Engineering & Technical Testing",
   openGraph: {
-    title: "JB TECH CONSULTANTS | Precision Testing, Surveys & Diamond Core Drilling",
+    title: "JB Tech Consultants | Precision Testing, Diamond Core Drilling & Surveys – Rajasthan",
     description:
-      "Certified geotechnical analysis, mineral testing, diamond core drilling, and engineering surveying across Rajasthan. Lead by Niranjan Suthar.",
+      "Certified geotechnical analysis, mineral testing, diamond core drilling, and engineering surveying across Rajasthan. Led by Niranjan Suthar. Headquartered in Udaipur.",
     url: "https://jbtechconsultants.com",
-    siteName: "JB TECH CONSULTANTS",
+    siteName: "JB Tech Consultants",
     locale: "en_IN",
-    type: "website"
+    type: "website",
+    images: [
+      {
+        url: "https://jbtechconsultants.com/images/jb-tech-01.jpg",
+        width: 1200,
+        height: 630,
+        alt: "JB Tech Consultants – Diamond Core Drilling & Soil Testing in Rajasthan"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "JB Tech Consultants | Engineering Testing & Surveys – Rajasthan",
+    description:
+      "Certified soil testing, mineral assays, diamond core drilling, and geotechnical surveys across Rajasthan. Contact Niranjan Suthar.",
+    images: ["https://jbtechconsultants.com/images/jb-tech-01.jpg"]
   },
   robots: {
     index: true,
@@ -56,11 +78,15 @@ export const metadata: Metadata = {
       index: true,
       follow: true,
       "max-image-preview": "large",
-      "max-snippet": -1
+      "max-snippet": -1,
+      "max-video-preview": -1
     }
   },
   alternates: {
-    canonical: "/"
+    canonical: "https://jbtechconsultants.com"
+  },
+  verification: {
+    google: "add-your-google-search-console-token-here"
   }
 };
 

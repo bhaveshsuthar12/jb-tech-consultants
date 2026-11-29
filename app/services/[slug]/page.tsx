@@ -66,13 +66,46 @@ export async function generateMetadata({
     };
   }
 
+  const title = `${service.title} in Rajasthan | JB Tech Consultants – Udaipur`;
+  const description = `${service.shortDesc} Certified ${service.title.toLowerCase()} services across Udaipur, Chittorgarh, Bhilwara & Rajasthan by JB Tech Consultants. Contact Niranjan Suthar.`;
+  const canonicalUrl = `https://jbtechconsultants.com/services/${service.slug}`;
+
   return {
-    title: `${service.title} in Rajasthan | JB Tech Consultants Chittorgarh`,
-    description: `${service.shortDesc} Certified engineering testing and consultancy in Chittorgarh, Bhilwara, Udaipur, and Rajasthan by JB Tech Consultants.`,
+    title,
+    description,
+    keywords: [
+      `${service.title.toLowerCase()} udaipur`,
+      `${service.title.toLowerCase()} rajasthan`,
+      `${service.title.toLowerCase()} chittorgarh`,
+      `${service.title.toLowerCase()} bhilwara`,
+      "JB Tech Consultants",
+      "Niranjan Suthar",
+      service.category.toLowerCase()
+    ],
+    alternates: {
+      canonical: canonicalUrl
+    },
     openGraph: {
-      title: `${service.title} | JB Tech Consultants`,
-      description: service.shortDesc,
-      type: "website"
+      title,
+      description,
+      url: canonicalUrl,
+      siteName: "JB Tech Consultants",
+      locale: "en_IN",
+      type: "website",
+      images: [
+        {
+          url: "https://jbtechconsultants.com/images/jb-tech-01.jpg",
+          width: 1200,
+          height: 630,
+          alt: `${service.title} – JB Tech Consultants Rajasthan`
+        }
+      ]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["https://jbtechconsultants.com/images/jb-tech-01.jpg"]
     }
   };
 }
@@ -91,21 +124,29 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
+    name: service.title,
     serviceType: service.title,
+    url: `https://jbtechconsultants.com/services/${service.slug}`,
     provider: {
       "@type": "LocalBusiness",
       name: "JB Tech Consultants",
       telephone: businessInfo.phone,
+      url: "https://jbtechconsultants.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "MP Setu Marg, Basant Nagar, Krishna Nagar",
-        addressLocality: "Chittorgarh",
+        streetAddress: "Plot 6, Arihant Colony, Road Number 3, Madri Industrial Area",
+        addressLocality: "Udaipur",
         addressRegion: "Rajasthan",
-        postalCode: "312001",
+        postalCode: "313003",
         addressCountry: "IN"
       }
     },
-    areaServed: "Rajasthan",
+    areaServed: [
+      { "@type": "City", name: "Udaipur" },
+      { "@type": "City", name: "Chittorgarh" },
+      { "@type": "City", name: "Bhilwara" },
+      { "@type": "AdministrativeArea", name: "Rajasthan" }
+    ],
     description: service.shortDesc
   };
 
